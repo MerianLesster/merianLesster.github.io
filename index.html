@@ -2,15 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Merian Lesster – Senior Frontend Engineer, Amsterdam</title>
 <meta name="claude:search" content="Interactive portfolio of Merian Lesster, a Senior Frontend Engineer in Amsterdam, built around one centred chat input with suggested questions orbiting it. Picking a question zooms into an answer about his background, Away.ai streaming chat, Experiencegift work, skills and contact details, on a soft peach and periwinkle gradient with drifting particles.">
 <meta name="description" content="Merian Lesster is a Senior Frontend Engineer in Amsterdam with 7+ years of experience in Vue, React and TypeScript. Ask his portfolio anything: Away.ai, Experiencegift, skills and more.">
 <meta property="og:title" content="Merian Lesster – Senior Frontend Engineer">
 <meta property="og:description" content="A portfolio you can talk to. Scalable frontend architecture, streaming AI interfaces and design systems. Amsterdam.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🚀%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
 @property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
@@ -27,7 +28,7 @@ a{color:inherit}
 #bg{position:absolute;inset:0;background:radial-gradient(circle at 14% 14%,#ffe0bcb8,#0000 29rem),radial-gradient(circle at 82% 7%,#c9deffb3,#0000 30rem),linear-gradient(145deg,#f4edf8,#e8eefb 48%,#f3edf6);animation:br 14s ease-in-out infinite}
 @keyframes br{50%{transform:scale(1.07) translate(-1.2%,1%)}}
 #wp{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 22px}
+header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:20;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:14px 22px}header>.btn{justify-self:end}.brand{justify-self:start}.bs{display:none}
 .brand{font:700 1.1rem var(--d);text-decoration:none}
 .btn{display:inline-block;text-decoration:none;font-weight:500;font-size:.92rem;padding:9px 16px;border-radius:99px;border:1px solid var(--ink);transition:background .2s,color .2s,transform .2s}
 .btn.p{background:var(--ink);color:#fff}.btn.p:hover{background:var(--acc);border-color:var(--acc)}
@@ -82,8 +83,8 @@ header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:20
 .stats b{display:block;font:700 2.1rem var(--d);color:var(--ink);letter-spacing:-.02em;line-height:1.1}
 .rw{display:grid;grid-template-columns:120px 1fr;gap:2px 16px;padding:11px 0;border-top:1px solid var(--line);font-size:.94rem}
 .rw small{color:var(--mute);font-size:.86rem}.rw b{font-weight:500}.rw span{color:var(--mute)}
-.lk{display:flex;flex-wrap:wrap;gap:10px}
-@media(max-width:560px){body{font-size:15px}.cb{font-size:13px;line-height:1.55}.cb .rw{font-size:.8rem}.cb .rw small{font-size:.72rem}.cb .tg span{font-size:.72rem;padding:2px 9px}.cb .btn{font-size:.78rem;padding:6px 12px}.rw{grid-template-columns:1fr}.cb{padding:14px 14px 16px;grid-template-columns:28px 1fr;gap:10px}.ch{padding:7px 8px 7px 14px;font-size:.72rem}.ar{width:28px;height:28px}.av{width:28px;height:28px;font-size:.62rem}.card{width:94vw;bottom:calc(50% + 42px);border-radius:20px;max-height:calc(50vh - 104px)}.orb{height:54px;width:92vw}.orb input{font-size:.95rem;padding-left:18px}.go{width:38px;height:38px}.pl span{padding:7px 14px;font-size:.84rem}.stats b{font-size:1.45rem}.stats div{max-width:none;font-size:.74rem}#hero{bottom:calc(50% + 46px)}header{padding:10px 16px}.btn{padding:7px 13px;font-size:.85rem}.ev{font-size:.66rem}.cap{font-size:.7rem}.fine{font-size:.6rem}}
+.lk{display:flex;flex-wrap:wrap;gap:10px}.rw .lk{margin-top:10px}
+@media(max-width:560px){body{font-size:15px}.bf{display:none}.bs{display:inline}.tabs button{padding:6px 13px;font-size:.8rem}.pt p{font-size:.76rem}.pb{padding:12px 16px 14px}.pb h3{font-size:1.25rem}.pb p{font-size:.8rem;margin:6px 0 8px}.vs{padding:7px 14px;font-size:.8rem}.stk{top:calc(138px + env(safe-area-inset-top,0px))}.cb{font-size:13px;line-height:1.55}.cb .rw{font-size:.8rem}.cb .rw small{font-size:.72rem}.cb .tg span{font-size:.72rem;padding:2px 9px}.cb .btn{font-size:.78rem;padding:6px 12px}.rw{grid-template-columns:1fr}.cb{padding:14px 14px 16px;grid-template-columns:28px 1fr;gap:10px}.ch{padding:7px 8px 7px 14px;font-size:.72rem}.ar{width:28px;height:28px}.av{width:28px;height:28px;font-size:.62rem}.card{width:94vw;bottom:calc(50% + 42px);border-radius:20px;max-height:calc(50vh - 104px)}.orb{height:54px;width:92vw}.orb input{font-size:16px;padding-left:18px}.go{width:38px;height:38px}.pl span{padding:7px 14px;font-size:.84rem}.stats b{font-size:1.45rem}.stats div{max-width:none;font-size:.74rem}#hero{bottom:calc(50% + 46px)}header{padding:10px 16px}.btn{padding:7px 13px;font-size:.85rem}.ev{font-size:.66rem}.cap{font-size:.7rem}.fine{font-size:.6rem}}
 @supports(height:1dvh){@media(max-width:560px){.card{max-height:calc(50dvh - 104px)}}}
 .fly{position:fixed;z-index:60;margin:0;display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;pointer-events:none;border:1px solid #fff;border-radius:99px;background:rgba(255,255,255,.92);color:var(--ink);box-shadow:0 14px 34px rgba(74,95,220,.3)}
 .fine{position:fixed;bottom:calc(10px + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font-size:.74rem;color:var(--mute);margin:0;z-index:2;padding:0 16px;line-height:1.35}
@@ -92,22 +93,52 @@ header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:20
 @keyframes lt{from{opacity:0;transform:translateY(.55em) scale(.9);filter:blur(10px)}}
 .wait .pl{pointer-events:none;cursor:default}
 .go:disabled{opacity:.4;cursor:default;transform:none}.go:disabled:hover{background:var(--ink)}
+.tabs{position:relative;display:grid;grid-template-columns:1fr 1fr;padding:4px;border-radius:99px;background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 6px 22px rgba(70,80,170,.14),inset 0 0 0 1px #fff}
+.tabs button{position:relative;z-index:1;border:0;background:none;padding:7px 18px;border-radius:99px;font:inherit;font-size:.88rem;color:var(--ink);cursor:pointer;transition:color .3s}
+.tabs button[aria-selected=true]{color:#fff}
+.ti{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:99px;background:var(--ink);transition:transform .55s cubic-bezier(.2,.9,.2,1)}.tabs.pf .ti{transform:translateX(100%)}
+.view{transition:opacity .6s ease,transform .85s cubic-bezier(.2,.9,.2,1),filter .6s ease,visibility 0s}
+.view.off{opacity:0;pointer-events:none;visibility:hidden;filter:blur(14px);transition:opacity .6s ease,transform .85s cubic-bezier(.2,.9,.2,1),filter .6s ease,visibility 0s .85s}
+#stage.off{transform:scale(1.35)}#pf.off{transform:scale(.7)}
+#pf{position:fixed;inset:0;overflow:hidden;z-index:1;--cw:min(76vw,310px)}
+@media(min-width:900px){#pf{--cw:340px}}
+.pt{position:absolute;top:calc(72px + env(safe-area-inset-top,0px));left:0;right:0;text-align:center;padding:0 20px}
+.pt h2{font:700 clamp(1.5rem,3.4vw,2.1rem)/1.1 var(--d);letter-spacing:-.02em;margin:0}.pt p{margin:6px auto 0;font-size:.88rem;color:var(--mute);max-width:46ch}
+.stk{position:absolute;left:0;right:0;top:calc(150px + env(safe-area-inset-top,0px));bottom:calc(104px + env(safe-area-inset-bottom,0px))}
+.pc{position:absolute;left:50%;top:50%;width:var(--cw);height:min(100%,440px);display:block;border-radius:28px;text-decoration:none;color:var(--ink);background:#fff;box-shadow:0 24px 60px rgba(70,80,170,.22),inset 0 0 0 1px #fff;overflow:hidden;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;touch-action:none;cursor:grab;transition:transform .7s cubic-bezier(.2,.9,.2,1),opacity .5s,filter .5s;will-change:transform}
+.pc:active{cursor:grabbing}
+.pi{display:flex;flex-direction:column;height:100%}.pi.hint{animation:wig 1.3s ease-in-out}
+@keyframes wig{25%{transform:translateX(-16px) rotate(-3deg)}65%{transform:translateX(16px) rotate(3deg)}}
+.pa{position:relative;flex:1.15;display:grid;place-items:center;overflow:hidden;background:var(--g)}
+.pa::before{content:"";position:absolute;width:140%;aspect-ratio:1;top:-45%;left:-20%;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.55),transparent 60%)}
+.pa svg{position:relative;width:76px;height:76px;stroke:#fff;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 8px 18px rgba(0,0,0,.18))}
+.pb{display:flex;flex-direction:column;padding:16px 20px 18px;background:#fff}.pb h3{font:700 1.5rem var(--d);letter-spacing:-.02em;margin:0}
+.pb code{font:.78rem var(--m);color:var(--mute)}.pb p{margin:8px 0 12px;font-size:.88rem;color:var(--mute);line-height:1.45}
+.vf{margin-top:auto;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}
+.vs{display:inline-flex;align-items:center;padding:9px 18px;border-radius:99px;background:var(--ink);color:#fff;text-decoration:none;font-weight:500;font-size:.85rem;transition:background .2s,transform .2s}.vs:hover{background:var(--acc);transform:translateY(-1px)}
+.stp{position:absolute;top:18px;padding:4px 12px;border:2px solid #fff;border-radius:10px;color:#fff;font:700 .85rem var(--d);letter-spacing:.08em;opacity:0;pointer-events:none;z-index:2}
+.stp.l{left:18px;transform:rotate(-12deg)}.stp.r{right:18px;transform:rotate(12deg)}
+.pcn{position:absolute;left:0;right:0;bottom:calc(36px + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;align-items:center;gap:18px}
+.pcn .ar{width:46px;height:46px}
+.dt i{display:inline-block;width:7px;height:7px;margin:0 3px;border-radius:99px;background:rgba(29,33,64,.2);transition:width .4s,background .4s}.dt i.on{width:22px;background:var(--ink)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div id="bgw"><div id="bg"></div></div>
 <canvas id="wp" aria-hidden="true"></canvas>
-<header><a class="brand" href="#stage" aria-label="Merian Lesster">Merian Lesster</a>
+<header><a class="brand" href="#stage" aria-label="Merian Lesster"><span class="bf">Merian Lesster</span><span class="bs">ML</span></a>
+<div class="tabs" id="tabs" role="tablist" aria-label="View"><span class="ti"></span><button type="button" role="tab" data-v="chat" aria-selected="true">Chat</button><button type="button" role="tab" data-v="pf" aria-selected="false">Portfolio</button></div>
 <!-- Place your PDF next to index.html with this exact file name -->
 <a class="btn p" href="assets/files/Merian_Lesster_Resume.pdf" download>Resume</a></header>
-<main id="stage">
+<main id="stage" class="view">
 <div id="hero"><h1>Merian Lesster</h1><p>Senior Frontend Engineer · Amsterdam · Vue, React, TypeScript</p></div>
 <div id="ring" role="group" aria-label="Suggested questions"></div>
 <form class="orb" id="orb" autocomplete="off"><input id="ip" type="text" maxlength="120" placeholder="Ask about Merian’s work, skills or availability" aria-label="Ask a question"><button class="go" type="submit" aria-label="Send"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h12M10 4l5 5-5 5"/></svg></button></form>
-<noscript><p style="position:absolute;top:90px;left:20px;right:20px">Merian Lesster is a Senior Frontend Engineer in Amsterdam with 7+ years of experience in Vue, React and TypeScript. This portfolio is an interactive chat and needs JavaScript. Contact: <a href="mailto:merianlesster27.ml@gmail.com">merianlesster27.ml@gmail.com</a>, <a href="https://linkedin.com/in/merian-lesster">LinkedIn</a>, <a href="https://github.com/MerianLesster">GitHub</a>.</p></noscript>
-</main>
 <p class="fine">Answers are written by Merian and scripted, not generated live.</p>
+<noscript><p style="position:absolute;top:90px;left:20px;right:20px">Merian Lesster is a Senior Frontend Engineer in Amsterdam with 7+ years of experience in Vue, React and TypeScript. This portfolio is an interactive chat and needs JavaScript. Contact: <a href="mailto:merianlesster27.ml@gmail.com">merianlesster27.ml@gmail.com</a>, <a href="https://linkedin.com/in/merian-lesster" target="_blank" rel="noopener noreferrer">LinkedIn</a>, <a href="https://github.com/MerianLesster" target="_blank" rel="noopener noreferrer">GitHub</a>.</p></noscript>
+</main>
+<section id="pf" class="view off" inert aria-label="Live portfolio"><div class="pt"><h2>Live work</h2><p>Production sites, plus two game projects built at university. Swipe through the cards, or use the arrow keys, and press a card’s button to open it.</p></div><div class="stk" id="stk"></div><div class="pcn"><button type="button" class="ar" id="pp" aria-label="Previous site"><svg width="16" height="16" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3L5 7l4 4"/></svg></button><div class="dt" id="dt" aria-hidden="true"></div><button type="button" class="ar" id="pn" aria-label="Next site"><svg width="16" height="16" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3l4 4-4 4"/></svg></button></div><p class="sr" id="pst" role="status"></p></section>
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)},rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -128,6 +159,7 @@ if(!rm){(function loop(t){frame(Math.min((t-last)/1000,.05));last=t;requestAnima
 addEventListener('pointermove',function(e){tx=(e.clientX/W-.5)*-36;ty=(e.clientY/H-.5)*-36})}
 var za=null;
 function zoom(d){if(rm)return;ts=d*1.4;setTimeout(function(){ts=.03},d>0?650:550);if(za)za.cancel();za=bgw.animate(d>0?[{transform:'scale(1)'},{transform:'scale(1.28)'}]:[{transform:'scale(1.28)'},{transform:'scale(1)'}],{duration:d>0?750:900,easing:'cubic-bezier(.3,0,.2,1)',fill:'forwards'})}
+/* SECURITY: innerHTML only ever receives developer-written constants below. Visitor input is used via .value / .textContent only. */
 /* content */
 var A='<span>',Z='</span>',AR='<i>›</i>';
 function ev(a){return '<div class="ev">'+a.map(function(x){return A+x+Z}).join(AR)+'</div>'}
@@ -139,10 +171,12 @@ var TOP=[
 {id:'me',q:'What is Merian like as a person?',k:[' personality ',' person ',' like ',' hobbies ',' hobby ',' fun ',' music ',' sing ',' singing ',' karaoke ',' dance ',' dancing ',' keyboard ',' nature ',' outside ',' character ',' people ',' easy '],t:'Merian is a people person. He loves to socialise, talk with people and help them, and people say he is easy to work with and has a likeable character. Away from the screen he sings (his go-to karaoke song is “All of Me” by John Legend), dances (he taught himself to shuffle), plays a bit of keyboard and loves a walk in nature.',r:tg(['People person','Karaoke','Shuffle dancing','Keyboard','Nature walks'])},
 {id:'stream',q:'How does the streaming chat work?',k:[' stream ',' streaming ',' sse ',' realtime ',' real time ',' pinia ',' state ',' reconnect '],t:'The backend sends Server-Sent Events, and the UI tells partial chunks apart from completed messages. A substantial Pinia store manages the conversation and streaming lifecycle, including cancellation. If the connection drops, the client reconnects with Last-Event-ID a limited number of times, so the reply resumes instead of vanishing. Cloudflare Turnstile runs as a gate when a message is sent, so it never blocks page load.',r:tg(['Vue.js','TypeScript','Pinia','Server-Sent Events','Last-Event-ID','Turnstile'])},
 {id:'eg',q:'What did he build at Experiencegift?',k:[' experiencegift ',' brand ',' brands ',' monorepo ',' performance ',' lighthouse ',' speed ',' refactor ',' storybook ',' design system '],t:'Merian contributes to a shared frontend monorepo behind several consumer brands, and led the architecture refactor of a new brand’s Vue and TypeScript codebase with feature-based structure, reusable components, composables and shared utilities. He built the Storybook component library, added unit and end-to-end tests, replaced an insecure localStorage fallback with the BroadcastChannel API for cross-tab auth, and set up Sentry monitoring with session replay.',r:'<div class="stats"><div><b>76 → 95</b>Lighthouse performance, from code splitting, lazy loading, asset prioritisation and SSG hydration work</div><div><b>~7 → ~4 min</b>deployment time, from pipeline caching</div></div><p class="cap">Two separate pieces of work, not one combined result.</p>'},
+{id:'sites',q:'Where can I see his live work?',k:[' live ',' sites ',' site ',' production ',' portfolio ',' projects ',' websites ',' website ',' show '],t:'These are the live sites in the Experiencegift ecosystem that Merian contributes to, from the Away.ai travel assistant to the brands on the shared multi-brand frontend, plus his two university game projects. Swipe through them in the portfolio and press the button on a card to open one.',r:'<button type="button" class="btn p" data-go="pf">Open the portfolio</button>'},
 {id:'stack',q:'What is his tech stack?',k:[' stack ',' skills ',' skill ',' tech ',' tools ',' vue ',' react ',' typescript ',' angular ',' next '],t:'Vue.js and TypeScript lead, with React, Next.js, Angular and JavaScript alongside them. Here is how it breaks down.',r:[['Frontend','Vue.js, React, Next.js, Angular, TypeScript, JavaScript, HTML, CSS, SCSS'],['Architecture','Monorepos, reusable components, SSR, SSG, code splitting'],['State','Pinia, async state, real-time streaming interfaces'],['Quality','Storybook, Vitest, Jest, Playwright, Sentry'],['Tools','Vite, Turbo, pnpm, Git, Bitbucket Pipelines'],['AI workflows','Claude Code, Builder.io, AI-assisted development']].map(function(x){return '<div class="rw"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('')},
+{id:'games',q:'Does he build games too?',k:[' game ',' games ',' unity ',' unreal ',' youtube ',' mamamoods ',' perpetuity ',' fun project ',' side project ',' university ',' final year '],t:'Yes. At university he built Perpetuity Rivalry, a third-person shooter in Unreal Engine 4, and for his final year project MamaMoods, a serious game in Unity that raises awareness of antenatal mental health. Both are on his YouTube channel.',r:'<div class="rw"><small>Unreal Engine 4</small><div><b>Perpetuity Rivalry</b><br><span>A third-person shooter, built as a fun project at university.</span><div class="lk"><a class="btn s" href="https://youtu.be/86yyHlS8N3k" target="_blank" rel="noopener noreferrer">Watch video 1 ↗</a><a class="btn s" href="https://youtu.be/xpI8gmR5Pj8" target="_blank" rel="noopener noreferrer">Watch video 2 ↗</a></div></div></div><div class="rw"><small>Unity · Final year project</small><div><b>MamaMoods</b><br><span>A serious game that raises awareness of antenatal mental health. Players learn the symptoms and the solutions for living a healthy life, and all the in-game information was validated by a mental health counselor.</span><div class="lk"><a class="btn s" href="https://youtu.be/-A6XAv5lSHg" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></div></div></div>'},
 {id:'exp',q:'Where has he worked?',k:[' experience ',' work ',' worked ',' career ',' job ',' stekz ',' history ',' where '],t:'Merian is a Senior Frontend Developer at Experiencegift, after more than four years as a Frontend Developer at Stekz.',r:'<div class="rw"><small>Mar 2026 to now</small><div><b>Senior Frontend Developer, Experiencegift</b><br><span>Amsterdam. Away.ai chat frontend, multi-brand monorepo, component library.</span></div></div><div class="rw"><small>Nov 2021 to Mar 2026</small><div><b>Frontend Developer, Stekz (Media2B B.V.)</b><br><span>Groningen. A Web Components and Lit library, a Vue architecture with PrimeVue and Pinia, and AG Grid data interfaces.</span></div></div>'},
 {id:'ai',q:'How does he use AI at work?',k:[' ai ',' workflow ',' claude ',' builder ',' llm '],t:'To move faster without giving up judgement. One workflow turns designs into reviewed, tested components, and in the case he measured it cut implementation from over a day to under 30 minutes. He reads, tests and understands everything that ships.',r:ev(['Builder.io','Claude Design','Claude Code','Storybook','Tests'])},
-{id:'contact',q:'How can I reach him?',k:[' contact ',' reach ',' email ',' linkedin ',' github ',' resume ',' cv ',' available ',' open '],t:'Merian is based in Amsterdam and open to opportunities in the Netherlands and remote-friendly European companies. If you have an interesting product challenge, he would like to hear about it.',r:'<div class="lk"><a class="btn p" href="mailto:merianlesster27.ml@gmail.com">Email</a><a class="btn s" href="https://linkedin.com/in/merian-lesster" rel="noopener">LinkedIn</a><a class="btn s" href="https://github.com/MerianLesster" rel="noopener">GitHub</a><a class="btn s" href="assets/files/Merian_Lesster_Resume.pdf" download>Resume</a></div>'}
+{id:'contact',q:'How can I reach him?',k:[' contact ',' reach ',' email ',' linkedin ',' github ',' resume ',' cv ',' available ',' open '],t:'Merian is based in Amsterdam and open to opportunities in the Netherlands and remote-friendly European companies. If you have an interesting product challenge, he would like to hear about it.',r:'<div class="lk"><a class="btn p" href="mailto:merianlesster27.ml@gmail.com">Email</a><a class="btn s" href="https://linkedin.com/in/merian-lesster" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn s" href="https://github.com/MerianLesster" target="_blank" rel="noopener noreferrer">GitHub</a><a class="btn s" href="assets/files/Merian_Lesster_Resume.pdf" download>Resume</a></div>'}
 ],FB={id:'fb',t:'I can only answer questions about Merian’s work, experience and skills. Try one of the questions around the input.',r:''};
 /* stage */
 var stage=$('stage'),ring=$('ring'),orb=$('orb'),ip=$('ip'),hero=$('hero'),card=null,hist=[],hi=-1,asked={},busy=false,els={},auto=0;
@@ -167,13 +201,13 @@ if(B.some(function(r){return hit(x,y,w+12,h+8,r)}))continue;ok=[x,y]}}
 ok=ok||[Math.cos(a0*PI)*rx,Math.sin(a0*PI)*ry];B.push([ok[0]-w/2,ok[1]-h/2,ok[0]+w/2,ok[1]+h/2]);o.push(ok)}
 return o}
 function tf(x,y,s){return 'translate(-50%,-50%) translate('+x+'px,'+y+'px) scale('+s+')'}
-function mkPill(t){var e=el('pl','<span>'+t.q+'</span>','button');e.type='button';e.style.cssText='--bt:'+(5+Math.random()*3).toFixed(1)+'s;--bd:-'+(Math.random()*5).toFixed(1)+'s;--bx:'+((Math.random()-.5)*16).toFixed(0)+'px';e.onclick=function(){t.id==='_'?restart():ask(t.q,t.id,e)};return e}
+function mkPill(t){var e=el('pl','','button'),sp=el('','','span');sp.textContent=t.q;e.appendChild(sp);e.type='button';e.style.cssText='--bt:'+(5+Math.random()*3).toFixed(1)+'s;--bd:-'+(Math.random()*5).toFixed(1)+'s;--bx:'+((Math.random()-.5)*16).toFixed(0)+'px';e.onclick=function(){t.id==='_'?restart():ask(t.q,t.id,e)};return e}
 function render(){var v=vis(),ids={};if(!v.length)v=[{id:'_',q:'Start over'}];
 v.forEach(function(t){ids[t.id]=1;if(!els[t.id]){var e=els[t.id]=mkPill(t);e.style.transform=tf(0,0,.3);e.style.opacity=0;ring.appendChild(e);e.getBoundingClientRect()}});
 var p=pos(v.length,!!card,v.map(function(t){var e=els[t.id];return [e.offsetWidth,e.offsetHeight]}));
 v.forEach(function(t,i){var e=els[t.id];e.style.transitionDelay=rm?'0s':(i*step)+'s';e.style.transform=tf(p[i][0],p[i][1],1);e.style.opacity=1;e.style.visibility=''});
 Object.keys(els).forEach(function(k){if(!ids[k]){var e=els[k];delete els[k];e.style.transitionDelay='0s';e.style.transform=tf(0,0,.3);e.style.opacity=0;e.style.pointerEvents='none';setTimeout(function(){e.remove()},700)}})}
-function fly(src,go){var a=src.getBoundingClientRect(),o=orb.getBoundingClientRect(),c=el('fly',src.textContent),w=Math.min(a.width,o.width-130),d=false;document.body.appendChild(c);
+function fly(src,go){var a=src.getBoundingClientRect(),o=orb.getBoundingClientRect(),c=el('fly'),w=Math.min(a.width,o.width-130),d=false;c.textContent=src.textContent;document.body.appendChild(c);
 var fs=getComputedStyle(src.firstChild).fontSize;
 function end(){if(d)return;d=true;c.remove();go()}
 c.animate([{left:a.left+'px',top:a.top+'px',width:a.width+'px',height:a.height+'px',fontSize:fs,opacity:1,transform:'none'},{offset:.45,transform:'translateY(-30px) scale(1.1)',opacity:1},{offset:.8,opacity:1},{left:(o.left+24)+'px',top:(o.top+o.height/2-a.height/2)+'px',width:w+'px',height:a.height+'px',fontSize:'17px',opacity:0,transform:'none'}],{duration:640,easing:'cubic-bezier(.5,0,.2,1)',fill:'forwards'}).onfinish=end;setTimeout(end,900)}
@@ -198,12 +232,72 @@ function fin(){p.classList.remove('ty');if(t.r)b.appendChild(el('rich',t.r));bus
 if(rm){tx.textContent=t.t;fin();return}
 p.classList.add('ty');var k=0;(function type(){k+=3;tx.textContent=t.t.slice(0,k);if(k<t.t.length)setTimeout(type,16);else fin()})()}
 function restart(){if(busy)return;if(card){card.remove();card=null}hist=[];hi=-1;asked={};hero.classList.remove('out','gone');render()}
+/* views and swipeable portfolio */
+var cur='chat',pf=$('pf'),tabs=$('tabs'),stk=$('stk'),dt=$('dt'),seen=false,top=0,fl=false,dr=null,mv=false;
+var V=function(u){return [['Visit site ↗',u]]};
+var SITES=[
+['Away.ai',V('https://away.ai'),'AI travel assistant. Merian owns the frontend chat and streaming experience.','linear-gradient(145deg,#7fb4ff,#59d5c8)','M4 5h16v11H9l-5 4z'],
+['Experiencegift',V('https://www.experiencegift.com'),'The main brand of the platform, built on a shared multi-brand frontend.','linear-gradient(145deg,#ffb88a,#ff8fa8)','M4 10h16v10H4z M3 7h18v3H3z M12 7v13 M12 7c-2-4-6-3-5 0 M12 7c2-4 6-3 5 0'],
+['Hotelgift',V('https://hotelgift.com'),'One of the brands on the shared multi-brand frontend.','linear-gradient(145deg,#b79cff,#7f94ff)','M5 21V4h9v17 M14 9h5v12 M8 8h3 M8 12h3 M8 16h3 M4 21h16'],
+['Flightgift',V('https://flightgift.com'),'One of the brands on the shared multi-brand frontend.','linear-gradient(145deg,#7ad0ff,#5a6bff)','M3 12l18-8-5 16-4-6z M12 14l9-10'],
+['Travelgift',V('https://travelgift.com'),'One of the brands on the shared multi-brand frontend.','linear-gradient(145deg,#8ee6c8,#6fb8ff)','M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M15.5 8.5l-2 5-5 2 2-5z'],
+['Traingift',V('https://traingift.com'),'One of the brands on the shared multi-brand frontend.','linear-gradient(145deg,#ffd27a,#ff8f6b)','M7 4h10a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z M5 11h14 M8 21l2-4 M16 21l-2-4'],
+['Perpetuity Rivalry',[['Video 1 ↗','https://youtu.be/86yyHlS8N3k'],['Video 2 ↗','https://youtu.be/xpI8gmR5Pj8']],'A third-person shooter built in Unreal Engine 4 as a fun project at university.','linear-gradient(145deg,#ff9a8b,#8f7bff)','M7 8h10a4 4 0 0 1 4 4v1a3 3 0 0 1-5.4 1.8L14.5 13h-5l-1.1 1.8A3 3 0 0 1 3 13v-1a4 4 0 0 1 4-4z M8 10.5v3 M6.5 12h3 M16 11h.01 M18 13h.01','Unreal Engine 4 · University project'],
+['MamaMoods',[['Watch on YouTube ↗','https://youtu.be/-A6XAv5lSHg']],'A serious game on antenatal mental health, built in Unity for his final year project. Content validated by a mental health counselor.','linear-gradient(145deg,#ffb3c7,#ffd9a0)','M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z','Unity · Final year project']];
+var HOSTS=[],n=SITES.length;SITES.forEach(function(x){x[1].forEach(function(l){HOSTS.push(new URL(l[1]).hostname)})});
+function ico(d){var v=document.createElementNS('http://www.w3.org/2000/svg','svg'),q=document.createElementNS('http://www.w3.org/2000/svg','path');v.setAttribute('viewBox','0 0 24 24');v.setAttribute('aria-hidden','true');q.setAttribute('d',d);v.appendChild(q);return v}
+function stamp(c){var e=el('stp '+c,'','span');e.textContent='NEXT';return e}
+var cards=SITES.map(function(x){var a=el('pc'),pi=el('pi'),pa=el('pa'),pb=el('pb'),h=el('','','h3'),c=el('','','code'),p=el('','','p'),f=el('vf');
+pa.style.setProperty('--g',x[3]);pa.appendChild(ico(x[4]));pa.appendChild(stamp('l'));pa.appendChild(stamp('r'));
+h.textContent=x[0];c.textContent=x[5]||new URL(x[1][0][1]).hostname.replace(/^www\./,'');p.textContent=x[2];
+x[1].forEach(function(l){var u=new URL(l[1]),v=el('vs','','a');v.href=u.href;v.target='_blank';v.rel='noopener noreferrer';v.draggable=false;v.textContent=l[0];v.setAttribute('aria-label',l[0].replace(' ↗','')+': '+x[0]+' (opens in a new tab)');f.appendChild(v)});
+pb.appendChild(h);pb.appendChild(c);pb.appendChild(p);pb.appendChild(f);pi.appendChild(pa);pi.appendChild(pb);a.appendChild(pi);stk.appendChild(a);
+dt.appendChild(el('','','i'));return a});
+function slot(r){var w=innerWidth>=900,a=Math.abs(r),cw=cards[0].offsetWidth||320,g=Math.min(cw*.6,(innerWidth/2-cw*.45)/2);
+if(w)return r===0?[0,0,0,1,1]:a<=2?[r*g,a*12,r*4,1-a*.09,1-a*.28]:[0,0,0,.8,0];
+return r===0?[0,0,0,1,1]:r>0&&r<3?[0,r*16,0,1-r*.05,1-r*.25]:[0,32,0,.9,0]}
+function lay(){var h=n>>1;cards.forEach(function(c,i){if(c.dataset.fly)return;var r=((i-top+n+h)%n)-h,s=slot(r),t=r===0;
+c.style.transform='translate(-50%,-50%) translate('+s[0]+'px,'+s[1]+'px) rotate('+s[2]+'deg) scale('+s[3]+')';c.style.opacity=s[4];c.style.zIndex=10-Math.abs(r);[].forEach.call(c.querySelectorAll('.vs'),function(v){v.tabIndex=t?0:-1});c.setAttribute('aria-hidden',t?'false':'true')});
+[].forEach.call(dt.children,function(d,k){d.classList.toggle('on',k===top)});$('pst').textContent=SITES[top][0]+', '+(top+1)+' of '+n}
+function next(dir){if(fl)return;fl=true;var c=cards[top],a=null;c.dataset.fly='1';top=(top+1)%n;lay();
+if(!rm)a=c.animate([{transform:c.style.transform,opacity:1},{transform:'translate(-50%,-50%) translate('+(dir*(innerWidth+240))+'px,60px) rotate('+(dir*24)+'deg)',opacity:0}],{duration:340,easing:'cubic-bezier(.5,0,.8,.4)'});
+function done(){if(a)a.cancel();delete c.dataset.fly;c.style.transition='none';lay();c.style.opacity=0;c.getBoundingClientRect();c.style.transition='';lay();fl=false}
+if(a)a.onfinish=done;else done()}
+function prev(){if(fl)return;fl=true;var j=(top-1+n)%n,c=cards[j];c.style.transition='none';c.style.transform='translate(-50%,-50%) translate(-'+(innerWidth+240)+'px,40px) rotate(-22deg)';c.style.opacity=1;c.getBoundingClientRect();c.style.transition='';top=j;lay();setTimeout(function(){fl=false},rm?0:450)}
+stk.addEventListener('pointerdown',function(e){
+  /* Let real links receive their own pointer/click events. Capturing the
+     pointer on the parent card can retarget the click and stop the link opening. */
+  if(e.target.closest('a,button'))return;
+  var c=e.target.closest('.pc');
+  if(!c||c!==cards[top]||fl)return;
+  dr={x:e.clientX,t:Date.now(),m:0,c:c};
+  c.style.transition='none';
+  try{c.setPointerCapture(e.pointerId)}catch(_){}
+});
+stk.addEventListener('pointermove',function(e){if(!dr)return;var dx=e.clientX-dr.x,c=dr.c;if(Math.abs(dx)>7)dr.m=1;if(!dr.m)return;
+c.style.transform='translate(-50%,-50%) translate('+dx+'px,'+(Math.abs(dx)*.12)+'px) rotate('+(dx*.05)+'deg)';
+c.querySelector('.stp.'+(dx<0?'r':'l')).style.opacity=Math.min(1,Math.abs(dx)/100);c.querySelector('.stp.'+(dx<0?'l':'r')).style.opacity=0});
+function up(e){if(!dr)return;var c=dr.c,dx=e.clientX-dr.x,v=Math.abs(dx)/(Date.now()-dr.t+1),m=dr.m;dr=null;c.style.transition='';[].forEach.call(c.querySelectorAll('.stp'),function(q){q.style.opacity=0});
+if(m){mv=true;setTimeout(function(){mv=false},0);if(Math.abs(dx)>90||v>.6)next(dx<0?-1:1);else lay()}}
+stk.addEventListener('pointerup',up);stk.addEventListener('pointercancel',up);
+stk.addEventListener('click',function(e){var c=e.target.closest('.pc');if(!c)return;if(mv){e.preventDefault();return}
+if(c!==cards[top]){e.preventDefault();top=cards.indexOf(c);lay();return}
+var l=e.target.closest('.vs');if(l){var u=new URL(l.href);if(u.protocol!=='https:'||HOSTS.indexOf(u.hostname)<0)e.preventDefault()}},true);
+$('pp').onclick=prev;$('pn').onclick=function(){next(-1)};
+addEventListener('resize',lay);lay();
+function inert(e,on){if(on)e.setAttribute('inert','');else e.removeAttribute('inert')}
+function show(v){if(v===cur)return;cur=v;var p=v==='pf';tabs.classList.toggle('pf',p);[].forEach.call(tabs.querySelectorAll('button'),function(b){b.setAttribute('aria-selected',String(b.getAttribute('data-v')===v))});
+stage.classList.toggle('off',p);pf.classList.toggle('off',!p);inert(stage,p);inert(pf,!p);zoom(p?1:-1);
+if(p){lay();if(!seen){seen=true;setTimeout(function(){cards[top].firstChild.classList.add('hint')},1000)}}}
+[].forEach.call(tabs.querySelectorAll('button'),function(b){b.addEventListener('click',function(){show(b.getAttribute('data-v')==='pf'?'pf':'chat')})});
+stage.addEventListener('click',function(e){var g=e.target.closest('[data-go]');if(g&&g.getAttribute('data-go')==='pf')show('pf')});
 orb.onsubmit=function(e){e.preventDefault();var v=ip.value.trim();if(!v||busy)return;ask(v)};
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){if(!card&&Object.keys(els).length)render()});
 var go=orb.querySelector('.go'),ph=innerWidth<560?'Ask about Merian…':ip.placeholder,step=.07;
-addEventListener('keydown',function(e){if((e.key==='ArrowUp'||e.key==='ArrowDown')&&!(e.target===ip&&ip.value)&&!busy&&card){e.preventDefault();nav(e.key==='ArrowUp'?-1:1)}});
+addEventListener('keydown',function(e){if((e.key==='ArrowUp'||e.key==='ArrowDown')&&!(e.target===ip&&ip.value)&&cur==='chat'&&!busy&&card){e.preventDefault();nav(e.key==='ArrowUp'?-1:1)}
+if(cur==='pf'&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){e.preventDefault();e.key==='ArrowLeft'?prev():next(-1)}});
 (function(){var h=hero.querySelector('h1'),tt=h.textContent;h.setAttribute('aria-label',tt);
-h.innerHTML=tt.split('').map(function(c,i){return '<span aria-hidden="true" style="--i:'+i+'">'+(c===' '?'&nbsp;':c)+'</span>'}).join('');
+h.textContent='';tt.split('').forEach(function(c,i){var l=el('','','span');l.setAttribute('aria-hidden','true');l.style.setProperty('--i',i);l.textContent=c===' '?'\u00a0':c;h.appendChild(l)});
 busy=true;ip.readOnly=true;go.disabled=true;ring.classList.add('wait');orb.classList.add('busy');
 function start(){ip.placeholder='';var q=TOP[0].q,i=0;(function typ(){ip.value=q.slice(0,++i);if(i<q.length)setTimeout(typ,rm?0:65);else{ring.classList.remove('wait');busy=false;ask(q,'who')}})()}
 if(rm){render();ip.placeholder=ph;auto=setTimeout(start,200);return}
